@@ -1,0 +1,6 @@
+TRAIN : 11 | Name : adarsh express | From : lko | To : ayo
+PASSENGER : 112 | Name : darsh verma | Mobile : 56645
+TRAIN : 12 | Name : adarsh | From : lko | To : ayo
+PASSENGER : 123 | Name : adarsh | Mobile : 482
+TRAIN : 1 | Name : sabarmati express | From : lko | To : ayo
+PASSENGER : 12345 | Name : Archita Patel | Mobile : 1234567891
